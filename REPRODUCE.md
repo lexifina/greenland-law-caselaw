@@ -1,0 +1,1 @@
+Built by Lexifina's glcaselaw scripts: fetch.py lists the Greenland courts' cases in Domsdatabasen (domsdatabasen.dk/webapi/api/Case/advanced; full list + full-text searches for appeals) and reads each decision document (/webapi/api/Case/document/<id>), oldest first; build.py writes one file and one commit per case in decision-date order and leaves out protected cases.
